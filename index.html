@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <script defer src='main.js'></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <span id="personal">
+        <h1 id="dashboard">Personal Dashboard</h1>
+        <hr>
+            <h2 id="Qgen">Quote Generator</h2>
+                <button id="generate" onclick="Gclick()">Click to Generate</button>
+            <p id="quote">- - -</p>
+        <hr>
+    </span>
+    <span id="digital">
+        <h1 id="dc">Digital Clock</h1>
+        <h2 id="time">---</h2>
+    </span>
+
+    <h1 id="news">Weekly Weather News</h1>
+
+    <div>
+        <button id="day1" class="days" onclick="Mon()" >Monday</button> 
+        <button id="day2" class="days" onclick="Tue()">Tuesday</button>
+        <button id="day3" class="days" onclick="Wed()">Wednesday</button>
+        <button id="day4" class="days" onclick="Thu()">Thursday</button> 
+        <button id="day5" class="days" onclick="Fri()">Friday</button>
+        <button id="day6" class="days" onclick="Sat()">Saturday</button>
+        <button id="day7" class="days" onclick="Sun()">Sunday</button>
+    </div>
+
+    <h2 id="weather"> Today</h2>
+    <img id="cloud" src="img/cloud.svg" width="200px" ><p id="cold">Cloudy -2°C</p> 
+
+</body>
+</html>
